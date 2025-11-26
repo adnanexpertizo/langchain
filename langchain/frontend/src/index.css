@@ -1,0 +1,46 @@
+.container {
+  padding: 20px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.inputRow {
+  border: 1px solid gray;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+.questionInput {
+  width: 300px;
+  padding: 10px;
+  height: 40px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #cccccc;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  border: 1px solid #999;
+  cursor: pointer;
+  background: white;
+}
+
+.btn:hover {
+  background: #f3f3f3;
+}
+
+.answerBox {
+  margin-top: 20px;
+}
